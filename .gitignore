@@ -97,6 +97,9 @@ test_*.py
 *_test.py
 tests/
 
+# Allow specific test files
+!create_better_test.py
+
 # Coverage
 .coverage
 htmlcov/
